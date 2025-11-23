@@ -9,7 +9,7 @@ const Header = () => {
       </div>
       <div>
         <ul className='flex items-center gap-5'>
-            <li><NavLink className={({isActive}) => (isActive ? "text-red-500" : "")} to="/home">Home</NavLink></li>
+            <li><NavLink className={({isActive}) => (isActive ? "text-red-500" : "")} to="/">Home</NavLink></li>
             <li><NavLink className={({isActive}) => (isActive ? "text-red-500" : "")} to="/about">About</NavLink></li>
             <li><NavLink className={({isActive}) => (isActive ? "text-red-500" : "")} to="/contact">Contact</NavLink></li>
             <li><NavLink className={({isActive}) => (isActive ? "text-red-500" : "")} to="/blog">Blog</NavLink></li>
